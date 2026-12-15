@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #333;
+}
+
+header {
+    background-color: #f4a261;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #264653;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #f4a261;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px;
+}
+
+.hero p {
+    margin: 20px;
+    font-size: 18px;
+}
+
+.hero img {
+    width: 70%;
+    max-width: 600px;
+    border-radius: 15px;
+}
+
+.content {
+    text-align: center;
+    padding: 30px;
+}
+
+.content h2 {
+    color: #e76f51;
+    margin-bottom: 25px;
+}
+
+.service {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.service h3 {
+    color: #2a9d8f;
+    margin-bottom: 10px;
+}
+
+.service img {
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+video {
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+form {
+    width: 80%;
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background-color: #e76f51;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #264653;
+}
+
+footer {
+    background-color: #264653;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .service {
+        width: 95%;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+}
